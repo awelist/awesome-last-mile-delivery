@@ -32,6 +32,7 @@ Platforms for managing delivery operations, dispatching, and workflows.
 Tools for planning efficient delivery routes and reducing operational costs.
 
 - [OptimoRoute](https://optimoroute.com/) — Route planning and optimization platform.
+- [RoutePlanPro](https://routeplanpro.com/) — Browser-based multi-stop route planner with 30 stops free (no login), CSV import, and optional paid plans up to 500 stops.
 - [Routific](https://routific.com/) — Route optimization tool for delivery businesses.
 - [Route4Me](https://route4me.com/) — Routing software for logistics and delivery operations.
 
