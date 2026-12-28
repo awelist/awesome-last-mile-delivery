@@ -1,41 +1,71 @@
-doc "Awesome Name" {
+doc "Awesome Last-Mile Delivery" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of platforms, tools, and technologies for last-mile delivery, including route optimization, delivery management, tracking, and urban logistics systems.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Delivery Management Platforms" {
+    | Platforms for managing delivery operations, dispatching, and workflows.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Onfleet](https://onfleet.com/) — Delivery management platform for last-mile logistics.
+    | - [Bringg](https://www.bringg.com/) — Delivery orchestration platform for enterprise logistics.
+    | - [FarEye](https://fareye.com/) — Last-mile delivery platform with real-time visibility and optimization.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Route Optimization" {
+    | Tools for planning efficient delivery routes and reducing operational costs.
+    |
+    | - [OptimoRoute](https://optimoroute.com/) — Route planning and optimization platform.
+    | - [Routific](https://routific.com/) — Route optimization tool for delivery businesses.
+    | - [Route4Me](https://route4me.com/) — Routing software for logistics and delivery operations.
+  }
+
+  section "Tracking & Customer Experience" {
+    | Platforms enhancing visibility, tracking, and communication with customers.
+    |
+    | - [Shipday](https://www.shipday.com/) — Delivery tracking and dispatch platform.
+    | - [Tookan](https://www.jungleworks.com/tookan/) — Delivery management and tracking platform.
+    | - [Project44](https://www.project44.com/) — Real-time logistics visibility platform.
+  }
+
+  section "Fleet & Driver Management" {
+    | Tools for managing drivers, vehicles, and operational efficiency.
+    |
+    | - [Samsara](https://www.samsara.com/) — Fleet management and telematics platform.
+    | - [Geotab](https://www.geotab.com/) — Fleet tracking and analytics solutions.
+    | - [Verizon Connect](https://verizonconnect.com/) — Fleet and driver management platform.
+  }
+
+  section "Autonomous & Emerging Delivery" {
+    | Innovative technologies shaping the future of last-mile delivery.
+    |
+    | - [Nuro](https://www.nuro.ai/) — Autonomous delivery vehicles for local goods transportation.
+    | - [Starship Technologies](https://www.starship.xyz/) — Autonomous delivery robots for urban environments.
+    | - [Zipline](https://www.flyzipline.com/) — Drone delivery system for medical and commercial logistics.
+  }
+
+  section "Retail & E-commerce Delivery" {
+    | Platforms and services focused on e-commerce and retail delivery operations.
+    |
+    | - [DoorDash Drive](https://www.doordash.com/drive/) — White-label delivery service for businesses.
+    | - [Uber Direct](https://www.uber.com/us/en/business/direct/) — On-demand delivery platform for retailers.
+    | - [Instacart Platform](https://www.instacart.com/company/platform/) — Grocery delivery and fulfillment technology.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Logistics](https://github.com/brandonhimpfen/awesome-logistics) — Platforms and tools for logistics and transportation systems.
+    | - [Awesome Supply Chain](https://github.com/brandonhimpfen/awesome-supply-chain) — End-to-end supply chain technologies and platforms.
+    | - [Awesome Warehouse Management](https://github.com/brandonhimpfen/awesome-warehouse-management) — Tools for warehouse operations and fulfillment.
   }
 
   section "Contribute" {
@@ -45,17 +75,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
